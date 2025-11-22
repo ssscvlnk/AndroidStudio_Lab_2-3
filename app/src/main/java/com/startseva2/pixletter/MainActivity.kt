@@ -57,6 +57,7 @@ fun InvitationTitle(modifier: Modifier = Modifier) {
             .padding(bottom = 16.dp)
     )
 }
+
 @Composable
 fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier) {
     val image = painterResource(R.drawable.pixelcasstle)
